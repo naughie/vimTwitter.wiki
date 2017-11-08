@@ -21,3 +21,4 @@ See the following pages.
 
 - [Get your timeline](HomeTimeline)
 - [Get specific user information](UserTimeline)
+- [Get the tweet with the ID](ShowTweet)
