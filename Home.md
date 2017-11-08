@@ -1,4 +1,4 @@
 vimTwitter -- Vim plugin for Twitter.
 
 - [Usage](Commands)
-- [ScreenShot](Images)
+- [Screen Shots](Images)
