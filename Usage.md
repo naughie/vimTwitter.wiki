@@ -18,3 +18,6 @@ See [Here](Setup).
 
 ## Details
 See the following pages.
+
+- [Get your timeline](HomeTimeline)
+- [Get specific user information](UserTimeline)
