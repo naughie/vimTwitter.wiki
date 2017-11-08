@@ -1,19 +1,3 @@
-# Usage
-## Directory structures
-```
-vimTwitter --+-- vim -----+-- autoload ----- twitter.vim
-             |            |
-             |            +-- syntax ----+-- twitter_user_timeline.vim
-             |                           |
-             |                           +-- twitter_tweet.vim
-             |                           |
-             |                           +-- twitter_user.vim
-             +-- python --+-- functions.py
-                          |
-                          +-- *.py
-```
-
-## Setup
 Suppose that the directory `vimTwitter/python` is located at `~/my/twitter/path/python`.
 
 In your `.vimrc`, set the variable `let g:twitter_script_path = '~/my/twitter/path/python'`, and, for instance:
