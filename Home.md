@@ -1,1 +1,1 @@
-Welcome to the vimTwitter wiki!
+vimTwitter -- Vim plugin for Twitter.
