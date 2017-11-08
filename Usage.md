@@ -22,3 +22,7 @@ See the following pages.
 - [Get your timeline](HomeTimeline)
 - [Get specific user information](UserTimeline)
 - [Get the tweet with the ID](ShowTweet)
+- [List your followings](ListFollowings)
+- [Retweet/Unretweet the tweet](Retweet)
+- [Favorite/Unfavorite the tweet](Favorite)
+- [Follow/Unfollow the user](Follow)
